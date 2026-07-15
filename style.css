@@ -1,0 +1,97 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Arial', sans-serif;
+    background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    overflow: hidden;
+}
+
+.container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    padding: 20px;
+    background: rgba(0, 0, 0, 0.3);
+    border-radius: 15px;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.5);
+}
+
+.scoreboard {
+    display: flex;
+    gap: 60px;
+    justify-content: center;
+    width: 100%;
+}
+
+.score-section {
+    text-align: center;
+    color: white;
+}
+
+.score-section h2 {
+    font-size: 1.2em;
+    margin-bottom: 10px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+.score-section p {
+    font-size: 2.5em;
+    font-weight: bold;
+    color: #00ff88;
+    text-shadow: 0 0 10px #00ff88;
+}
+
+#pongCanvas {
+    background-color: #0a0e27;
+    border: 3px solid #00ff88;
+    box-shadow: 0 0 20px rgba(0, 255, 136, 0.5);
+    display: block;
+    cursor: none;
+}
+
+.instructions {
+    text-align: center;
+    color: #ffffff;
+    font-size: 0.9em;
+    line-height: 1.5;
+    margin-top: 10px;
+}
+
+.instructions p {
+    margin: 5px 0;
+}
+
+.instructions strong {
+    color: #00ff88;
+}
+
+/* Responsive design for smaller screens */
+@media (max-width: 600px) {
+    .scoreboard {
+        gap: 40px;
+    }
+    
+    .score-section p {
+        font-size: 2em;
+    }
+    
+    #pongCanvas {
+        width: 100%;
+        height: auto;
+        max-width: 100%;
+    }
+    
+    .instructions {
+        font-size: 0.8em;
+    }
+}
